@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T07:18:36+01:00",
+ "stand": "2026-12-08T07:04:28+01:00",
  "tage": [
   {
    "datum": "2026-12-07",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 4.4,
      "gesundheit": 7,
      "kcal_portion": 324,
-     "begruendung": "Viel Gemüse, gute Proteinquelle"
+     "begruendung": "Low kcal, moderate Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
      "eiweiss_100g": 8.5,
      "gesundheit": 4,
      "kcal_portion": 666,
-     "begruendung": "Frittierte Snacks, hoher Fettgehalt"
+     "begruendung": "Viel Fett, hoher Kaloriengehalt"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 80.0,
      "eiweiss_100g": 2.4,
-     "gesundheit": 7,
+     "gesundheit": 6,
      "kcal_portion": 240,
-     "begruendung": "Viel Gemüse, ballaststoffreich"
+     "begruendung": "Ausgewogen, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 0.4,
      "gesundheit": 3,
      "kcal_portion": 84,
-     "begruendung": "Sehr kalorienarm, kaum Protein"
+     "begruendung": "Sehr wenig Protein, kaum Nährwert"
     },
     {
      "kategorie": "Hauptgericht",
@@ -67,9 +67,9 @@
      "vegetarisch": false,
      "kcal_100g": 127.0,
      "eiweiss_100g": 5.4,
-     "gesundheit": 5,
+     "gesundheit": 6,
      "kcal_portion": 381,
-     "begruendung": "Panierte Fisch, Remoulade erhöht Kalorien"
+     "begruendung": "Mäßige Kalorien, moderates Protein"
     }
    ]
   },
@@ -87,7 +87,7 @@
      "eiweiss_100g": 2.0,
      "gesundheit": 6,
      "kcal_portion": 264,
-     "begruendung": "Gemüseanteil gut, moderate Kalorien"
+     "begruendung": "Ausgewogen, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -99,7 +99,7 @@
      "eiweiss_100g": 1.4,
      "gesundheit": 5,
      "kcal_portion": 240,
-     "begruendung": "Wenig Protein, süße Sauce erhöht Zucker"
+     "begruendung": "Sehr wenig Protein, niedrige Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -111,7 +111,7 @@
      "eiweiss_100g": 8.0,
      "gesundheit": 7,
      "kcal_portion": 456,
-     "begruendung": "Mageres Fleisch, moderate Kohlenhydrate"
+     "begruendung": "Gutes Protein, moderate Kalorien"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 414,
-     "begruendung": "Ausgewogen, moderate Proteinmenge"
+     "begruendung": "Moderater Kaloriengehalt, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -139,9 +139,9 @@
      "vegetarisch": false,
      "kcal_100g": 115.0,
      "eiweiss_100g": 8.7,
-     "gesundheit": 6,
+     "gesundheit": 7,
      "kcal_portion": 345,
-     "begruendung": "Proteinreich, sahnige Sauce erhöht Fett"
+     "begruendung": "Hoher Protein, moderate Kalorien"
     }
    ]
   },
@@ -159,7 +159,7 @@
      "eiweiss_100g": 5.7,
      "gesundheit": 7,
      "kcal_portion": 363,
-     "begruendung": "Pflanzlich, gute Protein‑Kombination"
+     "begruendung": "Gutes Protein, niedrige Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -171,7 +171,7 @@
      "eiweiss_100g": 23.5,
      "gesundheit": 8,
      "kcal_portion": 1263,
-     "begruendung": "Hohe Protein, aber kalorienreich"
+     "begruendung": "Hoher Protein, aber sehr kalorienreich"
     }
    ]
   }
