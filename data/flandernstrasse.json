@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T07:50:32+01:00",
+ "stand": "2026-12-11T07:42:09+01:00",
  "tage": [
   {
    "datum": "2026-12-07",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 4.4,
      "gesundheit": 7,
      "kcal_portion": 324,
-     "begruendung": "Viel Gemüse, guter Protein‑zu‑Kohlenhydrat‑Mix"
+     "begruendung": "Hoher Gemüseanteil, gute Protein‑Quelle"
     },
     {
      "kategorie": "Hauptgericht",
@@ -45,7 +45,7 @@
      "eiweiss_100g": 2.4,
      "gesundheit": 8,
      "kcal_portion": 240,
-     "begruendung": "Vollkorn, Gemüse, moderater Proteinanteil"
+     "begruendung": "Viel Gemüse, ballaststoffreich, niedrige Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 0.4,
      "gesundheit": 2,
      "kcal_portion": 84,
-     "begruendung": "Sehr wenig Protein, kaum Nährstoffe"
+     "begruendung": "Sehr niedriger Protein‑ und Kaloriengehalt, wenig Nährwert"
     },
     {
      "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 5.4,
      "gesundheit": 6,
      "kcal_portion": 381,
-     "begruendung": "Milde Kalorien, aber Remoulade erhöht Fett"
+     "begruendung": "Fischprotein, Remoulade erhöht Fett"
     }
    ]
   },
@@ -99,7 +99,7 @@
      "eiweiss_100g": 1.4,
      "gesundheit": 5,
      "kcal_portion": 240,
-     "begruendung": "Wenig Protein, viele Kohlenhydrate, süße Sauce"
+     "begruendung": "Wenig Protein, viel Kohlenhydrate, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -111,7 +111,7 @@
      "eiweiss_100g": 8.0,
      "gesundheit": 7,
      "kcal_portion": 456,
-     "begruendung": "Mageres Fleisch, aber Tomatenspaghetti erhöhen Kohlenhydrate"
+     "begruendung": "Mageres Hähnchen, Tomatensauce, moderate Kohlenhydrate"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 414,
-     "begruendung": "Moderater Proteinanteil, relativ kalorienarm"
+     "begruendung": "Pesto liefert gesunde Fette, moderater Proteinanteil"
     },
     {
      "kategorie": "Hauptgericht",
@@ -141,7 +141,7 @@
      "eiweiss_100g": 8.7,
      "gesundheit": 6,
      "kcal_portion": 345,
-     "begruendung": "Proteinreich, aber sahnige Sauce erhöht Fett"
+     "begruendung": "Proteinreich, aber sahnige Sauce erhöht Kalorien"
     }
    ]
   },
@@ -159,7 +159,7 @@
      "eiweiss_100g": 5.7,
      "gesundheit": 7,
      "kcal_portion": 363,
-     "begruendung": "Pflanzliches Protein, ausgewogene Portion"
+     "begruendung": "Pflanzliches Protein, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -171,7 +171,7 @@
      "eiweiss_100g": 23.5,
      "gesundheit": 8,
      "kcal_portion": 1263,
-     "begruendung": "Hoher Protein‑ und Omega‑3‑Gehalt, aber kalorienreich"
+     "begruendung": "Fisch proteinreich, aber kalorienreich durch Chips"
     }
    ]
   }
