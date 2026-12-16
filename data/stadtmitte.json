@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T08:07:08+01:00",
+ "stand": "2026-12-16T02:03:01+01:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -14,8 +14,8 @@
      "kcal_100g": 104.0,
      "eiweiss_100g": 2.8,
      "gesundheit": 6,
-     "kcal_portion": 364,
-     "begruendung": "Low kcal, wenig Protein"
+     "kcal_portion": 312,
+     "begruendung": "Curry würzig, Protein niedrig"
     },
     {
      "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
      "eiweiss_100g": 8.0,
      "gesundheit": 5,
      "kcal_portion": 558,
-     "begruendung": "Mäßig kalorienreich, proteinreich"
+     "begruendung": "Käse hoch, Protein moderat"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 131.0,
      "eiweiss_100g": 7.6,
-     "gesundheit": 6,
-     "kcal_portion": 459,
-     "begruendung": "Gutes Protein, moderate Kalorien"
+     "gesundheit": 7,
+     "kcal_portion": 393,
+     "begruendung": "Viel Gemüse, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 7,
+     "gesundheit": 5,
      "kcal_portion": 375,
-     "begruendung": "Moderate kcal, gutes Protein"
+     "begruendung": "Fleisch mit Sauce, mittlerer Kaloriengehalt"
     },
     {
      "kategorie": "Hauptgericht",
@@ -67,9 +67,9 @@
      "vegetarisch": true,
      "kcal_100g": 88.0,
      "eiweiss_100g": 1.9,
-     "gesundheit": 8,
+     "gesundheit": 7,
      "kcal_portion": 264,
-     "begruendung": "Sehr low kcal, wenig Protein"
+     "begruendung": "Vegan, wenig Fett, Protein gering"
     }
    ]
   },
@@ -85,9 +85,9 @@
      "vegetarisch": true,
      "kcal_100g": 158.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 5,
+     "gesundheit": 7,
      "kcal_portion": 474,
-     "begruendung": "Kalorien mittel, Protein niedrig"
+     "begruendung": "Tomatensauce leicht, moderate Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -97,9 +97,9 @@
      "vegetarisch": true,
      "kcal_100g": 96.0,
      "eiweiss_100g": 2.3,
-     "gesundheit": 7,
-     "kcal_portion": 240,
-     "begruendung": "Sehr low kcal, wenig Protein"
+     "gesundheit": 4,
+     "kcal_portion": 288,
+     "begruendung": "Zuckerreich, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 119.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 6,
+     "gesundheit": 5,
      "kcal_portion": 357,
-     "begruendung": "Moderate kcal, Protein niedrig"
+     "begruendung": "Wurst fettig, Kalorien moderat"
     }
    ]
   },
@@ -127,9 +127,9 @@
      "vegetarisch": true,
      "kcal_100g": 101.0,
      "eiweiss_100g": 3.6,
-     "gesundheit": 7,
-     "kcal_portion": 354,
-     "begruendung": "Low kcal, wenig Protein"
+     "gesundheit": 8,
+     "kcal_portion": 303,
+     "begruendung": "Vollkorn, wenig Fett, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -139,9 +139,9 @@
      "vegetarisch": true,
      "kcal_100g": 238.0,
      "eiweiss_100g": 6.9,
-     "gesundheit": 4,
+     "gesundheit": 6,
      "kcal_portion": 714,
-     "begruendung": "Sehr kalorienreich, wenig Protein"
+     "begruendung": "Tofu proteinreich, Sauce kalorienreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 158.0,
      "eiweiss_100g": 9.5,
-     "gesundheit": 7,
+     "gesundheit": 4,
      "kcal_portion": 474,
-     "begruendung": "Hoher Protein, moderate kcal"
+     "begruendung": "Frittierte Wings, hoher Fettgehalt"
     }
    ]
   },
@@ -169,9 +169,9 @@
      "vegetarisch": true,
      "kcal_100g": 161.0,
      "eiweiss_100g": 8.2,
-     "gesundheit": 7,
+     "gesundheit": 6,
      "kcal_portion": 483,
-     "begruendung": "Gutes Protein, kcal hoch"
+     "begruendung": "Sojabolognese proteinreich, Kalorien mittel"
     },
     {
      "kategorie": "Hauptgericht",
@@ -183,7 +183,7 @@
      "eiweiss_100g": 6.2,
      "gesundheit": 5,
      "kcal_portion": 537,
-     "begruendung": "Kalorien hoch, Protein okay"
+     "begruendung": "Fischstäbchen frittiert, Protein okay"
     }
    ]
   }
