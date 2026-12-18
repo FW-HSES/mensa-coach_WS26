@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T12:36:37+01:00",
+ "stand": "2026-12-18T12:11:32+01:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -14,8 +14,8 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 2.9,
      "gesundheit": 7,
-     "kcal_portion": 285,
-     "begruendung": "Gemüse, wenig Fett, moderate Kalorien"
+     "kcal_portion": 238,
+     "begruendung": "Gemüsepfanne, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": true,
      "kcal_100g": 186.0,
      "eiweiss_100g": 8.0,
-     "gesundheit": 5,
-     "kcal_portion": 558,
-     "begruendung": "Käse hoch, Protein gut, aber fettig"
+     "gesundheit": 6,
+     "kcal_portion": 465,
+     "begruendung": "Käsehaltig, sättigend, moderat proteinreich"
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 131.0,
      "eiweiss_100g": 7.6,
      "gesundheit": 7,
-     "kcal_portion": 393,
-     "begruendung": "Pflanzlich, proteinreich, moderate Kalorien"
+     "kcal_portion": 328,
+     "begruendung": "Wenig Fett, viel Gemüse, proteinreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 4,
-     "kcal_portion": 375,
-     "begruendung": "Schweinebraten, reich an Fett und Kalorien"
+     "gesundheit": 5,
+     "kcal_portion": 313,
+     "begruendung": "Fleisch, Bratensauce, kalorienreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -68,8 +68,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 1.9,
      "gesundheit": 8,
-     "kcal_portion": 264,
-     "begruendung": "Ofenkartoffel, vegane Sauce, ballaststoffreich"
+     "kcal_portion": 220,
+     "begruendung": "Low‑Fat, ballaststoffreich"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "kcal_100g": 158.0,
      "eiweiss_100g": 4.6,
      "gesundheit": 7,
-     "kcal_portion": 474,
-     "begruendung": "Tomatensugo, wenig Fett, moderate Protein"
+     "kcal_portion": 395,
+     "begruendung": "Tomatensauce, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -97,9 +97,9 @@
      "vegetarisch": true,
      "kcal_100g": 150.0,
      "eiweiss_100g": 2.7,
-     "gesundheit": 5,
-     "kcal_portion": 450,
-     "begruendung": "Frittierte Rollen, wenig Protein, kalorienreich"
+     "gesundheit": 6,
+     "kcal_portion": 375,
+     "begruendung": "Frittierte Rollen, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 127.0,
      "eiweiss_100g": 10.4,
-     "gesundheit": 5,
-     "kcal_portion": 381,
-     "begruendung": "Gulasch, proteinreich, aber kalorienreich"
+     "gesundheit": 6,
+     "kcal_portion": 318,
+     "begruendung": "Spätzle, hoher Eiweiß"
     }
    ]
   },
@@ -128,8 +128,8 @@
      "kcal_100g": 101.0,
      "eiweiss_100g": 3.6,
      "gesundheit": 8,
-     "kcal_portion": 303,
-     "begruendung": "Vollkorn, wenig Fett, moderate Protein"
+     "kcal_portion": 253,
+     "begruendung": "Vollkorn, wenig Fett, proteinarm"
     },
     {
      "kategorie": "Hauptgericht",
@@ -140,8 +140,8 @@
      "kcal_100g": 238.0,
      "eiweiss_100g": 6.9,
      "gesundheit": 6,
-     "kcal_portion": 714,
-     "begruendung": "Tofu protein, aber kalorienreich durch Sauce"
+     "kcal_portion": 595,
+     "begruendung": "Tofu und Gemüse, aber kalorienreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 108.0,
      "eiweiss_100g": 4.2,
-     "gesundheit": 5,
-     "kcal_portion": 324,
-     "begruendung": "Fleisch und Sahne, moderat Protein, fettreich"
+     "gesundheit": 6,
+     "kcal_portion": 270,
+     "begruendung": "Fleisch und Sahne, moderat Kalorien"
     }
    ]
   },
@@ -170,8 +170,8 @@
      "kcal_100g": 61.0,
      "eiweiss_100g": 2.2,
      "gesundheit": 9,
-     "kcal_portion": 183,
-     "begruendung": "Gemüse, sehr low‑cal, wenig Protein"
+     "kcal_portion": 153,
+     "begruendung": "Sehr leicht, viel Gemüse"
     },
     {
      "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
      "vegetarisch": false,
      "kcal_100g": 187.0,
      "eiweiss_100g": 6.7,
-     "gesundheit": 4,
-     "kcal_portion": 561,
-     "begruendung": "Panierter Fisch, Remoulade, hoher Fettgehalt"
+     "gesundheit": 6,
+     "kcal_portion": 468,
+     "begruendung": "Panierter Fisch, moderate Kalorien"
     }
    ]
   }

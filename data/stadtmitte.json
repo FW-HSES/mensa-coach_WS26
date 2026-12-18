@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T12:36:37+01:00",
+ "stand": "2026-12-18T12:11:32+01:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -13,9 +13,9 @@
      "vegetarisch": true,
      "kcal_100g": 104.0,
      "eiweiss_100g": 2.8,
-     "gesundheit": 6,
-     "kcal_portion": 312,
-     "begruendung": "Hirse, wenig Protein, wenig Fett"
+     "gesundheit": 7,
+     "kcal_portion": 260,
+     "begruendung": "Curry, wenig Fett, niedriger Eiweiß"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": true,
      "kcal_100g": 186.0,
      "eiweiss_100g": 8.0,
-     "gesundheit": 5,
-     "kcal_portion": 558,
-     "begruendung": "Käse hoch, Protein gut, aber fettig"
+     "gesundheit": 6,
+     "kcal_portion": 465,
+     "begruendung": "Käsehaltig, sättigend, moderat proteinreich"
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 131.0,
      "eiweiss_100g": 7.6,
      "gesundheit": 7,
-     "kcal_portion": 393,
-     "begruendung": "Pflanzlich, proteinreich, moderate Kalorien"
+     "kcal_portion": 328,
+     "begruendung": "Wenig Fett, viel Gemüse, proteinreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 4,
-     "kcal_portion": 375,
-     "begruendung": "Schweinebraten, reich an Fett und Kalorien"
+     "gesundheit": 5,
+     "kcal_portion": 313,
+     "begruendung": "Fleisch, Bratensauce, kalorienreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -68,8 +68,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 1.9,
      "gesundheit": 8,
-     "kcal_portion": 264,
-     "begruendung": "Ofenkartoffel, vegane Sauce, ballaststoffreich"
+     "kcal_portion": 220,
+     "begruendung": "Low‑Fat, ballaststoffreich"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "kcal_100g": 158.0,
      "eiweiss_100g": 4.6,
      "gesundheit": 7,
-     "kcal_portion": 474,
-     "begruendung": "Tomatensugo, wenig Fett, moderate Protein"
+     "kcal_portion": 395,
+     "begruendung": "Tomatensauce, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -97,9 +97,9 @@
      "vegetarisch": true,
      "kcal_100g": 96.0,
      "eiweiss_100g": 2.3,
-     "gesundheit": 6,
-     "kcal_portion": 288,
-     "begruendung": "Milchreis süß, moderate Kalorien, wenig Protein"
+     "gesundheit": 5,
+     "kcal_portion": 240,
+     "begruendung": "Zuckerreich, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 119.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 4,
-     "kcal_portion": 357,
-     "begruendung": "Wurst, fettreich, moderate Protein"
+     "gesundheit": 6,
+     "kcal_portion": 298,
+     "begruendung": "Wurst, moderate Kalorien"
     }
    ]
   },
@@ -128,8 +128,8 @@
      "kcal_100g": 101.0,
      "eiweiss_100g": 3.6,
      "gesundheit": 8,
-     "kcal_portion": 303,
-     "begruendung": "Vollkorn, wenig Fett, moderate Protein"
+     "kcal_portion": 253,
+     "begruendung": "Vollkorn, wenig Fett, proteinarm"
     },
     {
      "kategorie": "Hauptgericht",
@@ -140,8 +140,8 @@
      "kcal_100g": 238.0,
      "eiweiss_100g": 6.9,
      "gesundheit": 6,
-     "kcal_portion": 714,
-     "begruendung": "Tofu protein, aber kalorienreich durch Sauce"
+     "kcal_portion": 595,
+     "begruendung": "Tofu und Gemüse, aber kalorienreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 158.0,
      "eiweiss_100g": 9.5,
-     "gesundheit": 3,
-     "kcal_portion": 474,
-     "begruendung": "Frittierte Wings, sehr fettig, hoher Kaloriengehalt"
+     "gesundheit": 5,
+     "kcal_portion": 395,
+     "begruendung": "Frittierte Wings, hoher Fettgehalt"
     }
    ]
   },
@@ -169,9 +169,9 @@
      "vegetarisch": true,
      "kcal_100g": 161.0,
      "eiweiss_100g": 8.2,
-     "gesundheit": 6,
-     "kcal_portion": 483,
-     "begruendung": "Sojabolognese, pflanzlich, moderate Kalorien"
+     "gesundheit": 7,
+     "kcal_portion": 403,
+     "begruendung": "Vegane Bolognese, moderat"
     },
     {
      "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
      "vegetarisch": false,
      "kcal_100g": 179.0,
      "eiweiss_100g": 6.2,
-     "gesundheit": 4,
-     "kcal_portion": 537,
-     "begruendung": "Fischstäbchen paniert, viel Fett"
+     "gesundheit": 5,
+     "kcal_portion": 448,
+     "begruendung": "Panierte Fischstäbchen, moderate Kalorien"
     }
    ]
   }
