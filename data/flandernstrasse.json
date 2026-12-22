@@ -1,191 +1,80 @@
 {
- "stand": "2026-12-18T12:11:32+01:00",
+ "stand": "2026-12-22T13:35:29+01:00",
  "tage": [
   {
-   "datum": "2026-12-14",
+   "datum": "2026-12-21",
    "wochentag": "Montag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Schupfnudel-Pfanne mit Zucchini, Paprika und Chilidip",
+     "name": "Gnocchi mit Tomatensauce und Rucolagarnitur",
      "preis_studierende": null,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 95.0,
-     "eiweiss_100g": 2.9,
-     "gesundheit": 7,
-     "kcal_portion": 238,
-     "begruendung": "Gemüsepfanne, wenig Fett"
+     "kcal_100g": 129.0,
+     "eiweiss_100g": 3.2,
+     "gesundheit": 5,
+     "kcal_portion": 323,
+     "begruendung": "Kohlenhydratreich, wenig Eiweiß, durchschnittlich"
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Allgäuer Käsespätzle mit Zwiebelschmelze",
+     "name": "Linsen und Spätzle mit Saiten",
      "preis_studierende": null,
      "vegan": false,
-     "vegetarisch": true,
-     "kcal_100g": 186.0,
-     "eiweiss_100g": 8.0,
-     "gesundheit": 6,
-     "kcal_portion": 465,
-     "begruendung": "Käsehaltig, sättigend, moderat proteinreich"
+     "vegetarisch": false,
+     "kcal_100g": 148.0,
+     "eiweiss_100g": 6.6,
+     "gesundheit": 7,
+     "kcal_portion": 370,
+     "begruendung": "Linsen proteinreich, ballaststoffreich, relativ gesund"
     }
    ]
   },
   {
-   "datum": "2026-12-15",
+   "datum": "2026-12-22",
    "wochentag": "Dienstag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Chili sin Carne und Reis",
-     "preis_studierende": null,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 131.0,
-     "eiweiss_100g": 7.6,
-     "gesundheit": 7,
-     "kcal_portion": 328,
-     "begruendung": "Wenig Fett, viel Gemüse, proteinreich"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Schweinebraten mit Bratensauce , Rotkraut und Kartoffelknödel",
-     "preis_studierende": null,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 125.0,
-     "eiweiss_100g": 7.2,
-     "gesundheit": 5,
-     "kcal_portion": 313,
-     "begruendung": "Fleisch, Bratensauce, kalorienreich"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Ofenkartoffel mit veganem Sour Creme Dip und Salat",
+     "name": "Blumenkohl-Kartoffel-Curry und Reis",
      "preis_studierende": null,
      "vegan": true,
      "vegetarisch": true,
      "kcal_100g": 88.0,
-     "eiweiss_100g": 1.9,
-     "gesundheit": 8,
+     "eiweiss_100g": 2.0,
+     "gesundheit": 4,
      "kcal_portion": 220,
-     "begruendung": "Low‑Fat, ballaststoffreich"
+     "begruendung": "Wenig Eiweiß, viel Kohlenhydrate, mäßig gesund"
+    },
+    {
+     "kategorie": "Hauptgericht",
+     "name": "Gebackener Fleischkäse an Bratensauce mit grobem Senf und Kartoffelsalat",
+     "preis_studierende": null,
+     "vegan": false,
+     "vegetarisch": false,
+     "kcal_100g": 131.0,
+     "eiweiss_100g": 5.6,
+     "gesundheit": 6,
+     "kcal_portion": 328,
+     "begruendung": "Fleischkäse liefert Eiweiß, aber hohe Kalorien"
     }
    ]
   },
   {
-   "datum": "2026-12-16",
+   "datum": "2026-12-23",
    "wochentag": "Mittwoch",
-   "gerichte": [
-    {
-     "kategorie": "Veganer Renner",
-     "name": "Penne an Tomatensugo mit Kräutern",
-     "preis_studierende": null,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 158.0,
-     "eiweiss_100g": 4.6,
-     "gesundheit": 7,
-     "kcal_portion": 395,
-     "begruendung": "Tomatensauce, moderate Kalorien"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Mini-Frühlingsrollen mit fruchtiger Currysauce und Duftreis",
-     "preis_studierende": null,
-     "vegan": false,
-     "vegetarisch": true,
-     "kcal_100g": 150.0,
-     "eiweiss_100g": 2.7,
-     "gesundheit": 6,
-     "kcal_portion": 375,
-     "begruendung": "Frittierte Rollen, moderate Kalorien"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Schweinegulasch mit Paprika und Spätzle",
-     "preis_studierende": null,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 127.0,
-     "eiweiss_100g": 10.4,
-     "gesundheit": 6,
-     "kcal_portion": 318,
-     "begruendung": "Spätzle, hoher Eiweiß"
-    }
-   ]
+   "gerichte": []
   },
   {
-   "datum": "2026-12-17",
+   "datum": "2026-12-24",
    "wochentag": "Donnerstag",
-   "gerichte": [
-    {
-     "kategorie": "Veganer Renner",
-     "name": "Grünkernragout mit Kichererbsen und Dinkelvollkornbrötchen",
-     "preis_studierende": null,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 101.0,
-     "eiweiss_100g": 3.6,
-     "gesundheit": 8,
-     "kcal_portion": 253,
-     "begruendung": "Vollkorn, wenig Fett, proteinarm"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Gnocchi- Gemüsepfanne mit mariniertem Tofu und Tomatensauce",
-     "preis_studierende": null,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 238.0,
-     "eiweiss_100g": 6.9,
-     "gesundheit": 6,
-     "kcal_portion": 595,
-     "begruendung": "Tofu und Gemüse, aber kalorienreich"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Köttbullar mit Rahmsauce ,Preiselbeeren und Salzkartoffeln",
-     "preis_studierende": null,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 108.0,
-     "eiweiss_100g": 4.2,
-     "gesundheit": 6,
-     "kcal_portion": 270,
-     "begruendung": "Fleisch und Sahne, moderat Kalorien"
-    }
-   ]
+   "gerichte": []
   },
   {
-   "datum": "2026-12-18",
+   "datum": "2026-12-25",
    "wochentag": "Freitag",
-   "gerichte": [
-    {
-     "kategorie": "Veganer Renner",
-     "name": "Kartoffel-Gemüse-Pfanne",
-     "preis_studierende": null,
-     "vegan": true,
-     "vegetarisch": true,
-     "kcal_100g": 61.0,
-     "eiweiss_100g": 2.2,
-     "gesundheit": 9,
-     "kcal_portion": 153,
-     "begruendung": "Sehr leicht, viel Gemüse"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Paniertes Seelachsfilet mit Remouladensauce und Kartoffelsalat",
-     "preis_studierende": null,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 187.0,
-     "eiweiss_100g": 6.7,
-     "gesundheit": 6,
-     "kcal_portion": 468,
-     "begruendung": "Panierter Fisch, moderate Kalorien"
-    }
-   ]
+   "gerichte": []
   }
  ]
 }
